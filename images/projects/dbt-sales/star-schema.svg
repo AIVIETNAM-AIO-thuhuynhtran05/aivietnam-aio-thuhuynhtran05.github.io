@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 758" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="758" fill="#ffffff"/>
+<text x="40" y="40" font-size="20" font-weight="700" fill="#0f172a">Sales star schema</text>
+<text x="1160" y="40" font-size="13" fill="#64748b" text-anchor="end">Surrogate keys from dbt_utils.generate_surrogate_key · DD = degenerate dimension</text>
+<path d="M455 255.0 H430 V129.0 H330" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="445" y="249.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="340" y="123.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M455 281.0 H412 V291.0 H330" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="445" y="275.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="340" y="285.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M455 333.0 H376 V453.0 H330" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="445" y="327.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="340" y="447.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M455 411.0 H394 V615.0 H330" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="445" y="405.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="340" y="609.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M745 307.0 H770 V129.0 H870" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="755" y="301.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="860" y="123.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M745 359.0 H788 V317.0 H870" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="755" y="353.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="860" y="311.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<path d="M745 385.0 H806 V505.0 H870" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<text x="755" y="379.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">N</text>
+<text x="860" y="499.0" font-size="13" font-weight="700" fill="#64748b" text-anchor="middle">1</text>
+<rect x="455" y="144" width="290" height="474" rx="10" fill="#ffffff" stroke="#e11d48" stroke-width="2"/>
+<path d="M455 184 V154 a10 10 0 0 1 10 -10 H735 a10 10 0 0 1 10 10 V184 Z" fill="#e11d48"/>
+<text x="469" y="170" font-size="16" font-weight="700" fill="#ffffff">fact_sales</text>
+<text x="731" y="169" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">FACT · ORDER ITEM GRAIN</text>
+<rect x="467" y="194" width="26" height="18" rx="4" fill="#fef3c7"/><text x="480" y="207" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="501" y="208" font-size="13.5" fill="#0f172a" font-weight="600">order_item_id</text>
+<text x="731" y="208" font-size="11.5" fill="#64748b" text-anchor="end">BIGINT</text>
+<rect x="457" y="216" width="286" height="26" fill="#f8fafc"/>
+<rect x="467" y="220" width="26" height="18" rx="4" fill="#f1f5f9"/><text x="480" y="233" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">DD</text>
+<text x="501" y="234" font-size="13.5" fill="#0f172a" font-weight="600">order_id</text>
+<text x="731" y="234" font-size="11.5" fill="#64748b" text-anchor="end">BIGINT</text>
+<rect x="467" y="246" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="259" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="260" font-size="13.5" fill="#0f172a" font-weight="600">order_date_key</text>
+<text x="731" y="260" font-size="11.5" fill="#64748b" text-anchor="end">INT</text>
+<rect x="457" y="268" width="286" height="26" fill="#f8fafc"/>
+<rect x="467" y="272" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="285" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="286" font-size="13.5" fill="#0f172a" font-weight="600">customer_key</text>
+<text x="731" y="286" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="467" y="298" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="311" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="312" font-size="13.5" fill="#0f172a" font-weight="600">product_key</text>
+<text x="731" y="312" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="457" y="320" width="286" height="26" fill="#f8fafc"/>
+<rect x="467" y="324" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="337" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="338" font-size="13.5" fill="#0f172a" font-weight="600">ship_to_geography_key</text>
+<text x="731" y="338" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="467" y="350" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="363" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="364" font-size="13.5" fill="#0f172a" font-weight="600">promotion_key</text>
+<text x="731" y="364" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="457" y="372" width="286" height="26" fill="#f8fafc"/>
+<rect x="467" y="376" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="389" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="390" font-size="13.5" fill="#0f172a" font-weight="600">shipping_method_key</text>
+<text x="731" y="390" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="467" y="402" width="26" height="18" rx="4" fill="#e0f2fe"/><text x="480" y="415" font-size="10" font-weight="700" fill="#0369a1" text-anchor="middle">FK</text>
+<text x="501" y="416" font-size="13.5" fill="#0f172a" font-weight="600">order_status_key</text>
+<text x="731" y="416" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="457" y="424" width="286" height="26" fill="#f8fafc"/>
+<text x="469" y="442" font-size="13.5" fill="#0f172a">quantity</text>
+<text x="731" y="442" font-size="11.5" fill="#64748b" text-anchor="end">INT</text>
+<text x="469" y="468" font-size="13.5" fill="#0f172a">gross_amount</text>
+<text x="731" y="468" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<rect x="457" y="476" width="286" height="26" fill="#f8fafc"/>
+<text x="469" y="494" font-size="13.5" fill="#0f172a">discount_amount</text>
+<text x="731" y="494" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<text x="469" y="520" font-size="13.5" fill="#0f172a">net_amount</text>
+<text x="731" y="520" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<rect x="457" y="528" width="286" height="26" fill="#f8fafc"/>
+<text x="469" y="546" font-size="13.5" fill="#0f172a">tax_amount</text>
+<text x="731" y="546" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<text x="469" y="572" font-size="13.5" fill="#0f172a">recognized_revenue</text>
+<text x="731" y="572" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<rect x="457" y="580" width="286" height="26" fill="#f8fafc"/>
+<text x="469" y="598" font-size="13.5" fill="#0f172a">refunded_amount</text>
+<text x="731" y="598" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<rect x="40" y="70" width="290" height="136" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M40 110 V80 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V110 Z" fill="#4f46e5"/>
+<text x="54" y="96" font-size="16" font-weight="700" fill="#ffffff">dim_date</text>
+<text x="316" y="95" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="52" y="120" width="26" height="18" rx="4" fill="#fef3c7"/><text x="65" y="133" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="86" y="134" font-size="13.5" fill="#0f172a" font-weight="600">date_key</text>
+<text x="316" y="134" font-size="11.5" fill="#64748b" text-anchor="end">INT</text>
+<rect x="42" y="142" width="286" height="26" fill="#f8fafc"/>
+<text x="54" y="160" font-size="13.5" fill="#0f172a">year · quarter · month</text>
+<text x="54" y="186" font-size="13.5" fill="#0f172a">is_weekend</text>
+<text x="316" y="186" font-size="11.5" fill="#64748b" text-anchor="end">BOOL</text>
+<rect x="40" y="232" width="290" height="136" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M40 272 V242 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V272 Z" fill="#4f46e5"/>
+<text x="54" y="258" font-size="16" font-weight="700" fill="#ffffff">dim_customer</text>
+<text x="316" y="257" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="52" y="282" width="26" height="18" rx="4" fill="#fef3c7"/><text x="65" y="295" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="86" y="296" font-size="13.5" fill="#0f172a" font-weight="600">customer_key</text>
+<text x="316" y="296" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="42" y="304" width="286" height="26" fill="#f8fafc"/>
+<text x="54" y="322" font-size="13.5" fill="#0f172a">signup_date</text>
+<text x="316" y="322" font-size="11.5" fill="#64748b" text-anchor="end">DATE</text>
+<text x="54" y="348" font-size="13.5" fill="#0f172a">first_order_cohort_month</text>
+<text x="316" y="348" font-size="11.5" fill="#64748b" text-anchor="end">DATE</text>
+<rect x="40" y="394" width="290" height="136" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M40 434 V404 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V434 Z" fill="#4f46e5"/>
+<text x="54" y="420" font-size="16" font-weight="700" fill="#ffffff">dim_geography</text>
+<text x="316" y="419" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="52" y="444" width="26" height="18" rx="4" fill="#fef3c7"/><text x="65" y="457" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="86" y="458" font-size="13.5" fill="#0f172a" font-weight="600">geography_key</text>
+<text x="316" y="458" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="42" y="466" width="286" height="26" fill="#f8fafc"/>
+<text x="54" y="484" font-size="13.5" fill="#0f172a">state_province · city</text>
+<text x="54" y="510" font-size="13.5" fill="#0f172a">postal_code</text>
+<text x="316" y="510" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<rect x="40" y="556" width="290" height="136" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M40 596 V566 a10 10 0 0 1 10 -10 H320 a10 10 0 0 1 10 10 V596 Z" fill="#4f46e5"/>
+<text x="54" y="582" font-size="16" font-weight="700" fill="#ffffff">dim_order_status</text>
+<text x="316" y="581" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="52" y="606" width="26" height="18" rx="4" fill="#fef3c7"/><text x="65" y="619" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="86" y="620" font-size="13.5" fill="#0f172a" font-weight="600">order_status_key</text>
+<text x="316" y="620" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="42" y="628" width="286" height="26" fill="#f8fafc"/>
+<text x="54" y="646" font-size="13.5" fill="#0f172a">status_name</text>
+<text x="316" y="646" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<text x="54" y="672" font-size="13.5" fill="#0f172a">counts_as_revenue</text>
+<text x="316" y="672" font-size="11.5" fill="#64748b" text-anchor="end">BOOL</text>
+<rect x="870" y="70" width="290" height="162" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M870 110 V80 a10 10 0 0 1 10 -10 H1150 a10 10 0 0 1 10 10 V110 Z" fill="#4f46e5"/>
+<text x="884" y="96" font-size="16" font-weight="700" fill="#ffffff">dim_product</text>
+<text x="1146" y="95" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="882" y="120" width="26" height="18" rx="4" fill="#fef3c7"/><text x="895" y="133" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="916" y="134" font-size="13.5" fill="#0f172a" font-weight="600">product_key</text>
+<text x="1146" y="134" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="872" y="142" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="160" font-size="13.5" fill="#0f172a">sku · product_name</text>
+<text x="884" y="186" font-size="13.5" fill="#0f172a">category_name</text>
+<text x="1146" y="186" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<rect x="872" y="194" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="212" font-size="13.5" fill="#0f172a">brand_name</text>
+<text x="1146" y="212" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<rect x="870" y="258" width="290" height="162" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M870 298 V268 a10 10 0 0 1 10 -10 H1150 a10 10 0 0 1 10 10 V298 Z" fill="#4f46e5"/>
+<text x="884" y="284" font-size="16" font-weight="700" fill="#ffffff">dim_promotion</text>
+<text x="1146" y="283" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="882" y="308" width="26" height="18" rx="4" fill="#fef3c7"/><text x="895" y="321" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="916" y="322" font-size="13.5" fill="#0f172a" font-weight="600">promotion_key</text>
+<text x="1146" y="322" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="872" y="330" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="348" font-size="13.5" fill="#0f172a">coupon_code</text>
+<text x="1146" y="348" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<text x="884" y="374" font-size="13.5" fill="#0f172a">discount_value</text>
+<text x="1146" y="374" font-size="11.5" fill="#64748b" text-anchor="end">DECIMAL</text>
+<rect x="872" y="382" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="400" font-size="13.5" fill="#0f172a">has_promotion</text>
+<text x="1146" y="400" font-size="11.5" fill="#64748b" text-anchor="end">BOOL</text>
+<rect x="870" y="446" width="290" height="162" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="2"/>
+<path d="M870 486 V456 a10 10 0 0 1 10 -10 H1150 a10 10 0 0 1 10 10 V486 Z" fill="#4f46e5"/>
+<text x="884" y="472" font-size="16" font-weight="700" fill="#ffffff">dim_shipping_method</text>
+<text x="1146" y="471" font-size="10" font-weight="700" fill="#ffffff" fill-opacity="0.8" text-anchor="end" letter-spacing="1">DIMENSION</text>
+<rect x="882" y="496" width="26" height="18" rx="4" fill="#fef3c7"/><text x="895" y="509" font-size="10" font-weight="700" fill="#b45309" text-anchor="middle">PK</text>
+<text x="916" y="510" font-size="13.5" fill="#0f172a" font-weight="600">shipping_method_key</text>
+<text x="1146" y="510" font-size="11.5" fill="#64748b" text-anchor="end">HASH</text>
+<rect x="872" y="518" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="536" font-size="13.5" fill="#0f172a">shipping_method_name</text>
+<text x="1146" y="536" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<text x="884" y="562" font-size="13.5" fill="#0f172a">carrier</text>
+<text x="1146" y="562" font-size="11.5" fill="#64748b" text-anchor="end">TEXT</text>
+<rect x="872" y="570" width="286" height="26" fill="#f8fafc"/>
+<text x="884" y="588" font-size="13.5" fill="#0f172a">estimated_days</text>
+<text x="1146" y="588" font-size="11.5" fill="#64748b" text-anchor="end">INT</text>
+<text x="600.0" y="728" font-size="13" fill="#64748b" text-anchor="middle">Other facts share these dimensions: fact_orders (order) · fact_payments (payment) · fact_shipments (shipment) · fact_returns (return)</text>
+</svg>
